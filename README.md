@@ -1,94 +1,108 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=6e40c9&height=200&section=header&text=Muhammad%20Azhar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20·%20ML%20Researcher%20·%20MS(AI)%20@%20FAST%20NUCES&descSize=16&descAlignY=58&descColor=ddccff)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1424,100:2447F5&height=230&section=header&text=AI%20Engineer&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=LLMs%20%C2%B7%20RAG%20%C2%B7%20MCP%20%C2%B7%20Agents%20%C2%B7%20CNNs%20%C2%B7%20MLOps&descSize=18&descAlignY=59&descColor=E3E9FE" alt="AI Engineer: LLMs, RAG, MCP, Agents, CNNs, MLOps" width="100%" />
 
-*Building intelligent systems that drive 10x efficiency*
+<h1>I build AI systems that survive production.</h1>
 
-[![Portfolio](https://img.shields.io/badge/azhar.com.pk-6e40c9?style=flat-square&logo=google-chrome&logoColor=white)](https://azhar.com.pk/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-5k+-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/azharthegeek)
-[![Medium](https://img.shields.io/badge/Medium-Articles-12100E?style=flat-square&logo=medium&logoColor=white)](https://azharthegeek.medium.com)
-[![YouTube](https://img.shields.io/badge/TechShoor-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@TechShoor)
-[![Twitter](https://img.shields.io/twitter/follow/azharthegeek?style=flat-square&logo=x&logoColor=white&color=000000&label=@azharthegeek)](https://twitter.com/intent/follow?screen_name=azharthegeek)
+Specializing in **computer vision**, **deep learning** and **LLM systems**,<br/>
+from model training to deployment and monitoring in production.
 
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-azhar.com.pk-2447F5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.azhar.com.pk/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/azharthegeek)
+[![Book a call](https://img.shields.io/badge/Book_a_call-Calendly-0B1424?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/azharthegeek)
 
-## What I Do
+<br/>
 
-AI Engineer at **[Al Nafi](https://alnafi.com)** deploying production-grade AI systems - RAG pipelines, LLM agents, computer vision, and intelligent APIs. Founder of **[TechShoor](https://techshoor.com)** · Published researcher in RL & Agricultural AI.
-
-[![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/azharthegeek)
-
-## Core Stack
-
-<div align="center">
-
-**ML & Deep Learning**
-
-[![ML Stack](https://skillicons.dev/icons?i=py,tensorflow,pytorch,opencv&theme=dark)](https://skillicons.dev)
-
-**LLMs & GenAI**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1a1a2e?style=for-the-badge&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6e40c9?style=for-the-badge&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-
-**Vector DBs & RAG**
-
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-ff6f00?style=for-the-badge&logoColor=white)
-![Milvus](https://img.shields.io/badge/Milvus-00bfff?style=for-the-badge&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0057b7?style=for-the-badge&logoColor=white)
-
-**Infra & Cloud**
-
-[![Infra Stack](https://skillicons.dev/icons?i=fastapi,docker,kubernetes,azure,aws,linux,git&theme=dark)](https://skillicons.dev)
+<table>
+<tr>
+<td align="center" width="200"><h3>150+</h3>models deployed<br/>to production</td>
+<td align="center" width="200"><h3>4+</h3>years building<br/>production AI</td>
+<td align="center" width="200"><h3>10,000+</h3>users served<br/>in production</td>
+</tr>
+</table>
 
 </div>
 
-[![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/azharthegeek)
+## Expertise
 
-## GitHub Stats
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>CNNs &amp; Computer Vision</h3>
+<b>Image classification and detection</b><br/>
+Convolutional networks for satellite imagery and medical X-rays, from model training to fast production inference.
+</td>
+<td width="50%" valign="top">
+<h3>Deep Learning</h3>
+<b>End-to-end model development</b><br/>
+Custom vision and NLP models built with PyTorch, TensorFlow and scikit-learn, from training to production API.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>RAG</h3>
+<b>Grounded answers with cited sources</b><br/>
+Ingestion, chunking, embeddings and retrieval, tuned against real questions.
+</td>
+<td width="50%" valign="top">
+<h3>MCP</h3>
+<b>Standardized tool and data access</b><br/>
+Model Context Protocol servers and clients that connect models to internal systems through one interface.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Agents</h3>
+<b>Traceable multi-step workflows</b><br/>
+Graph-based agents with tool calling, state and guardrails, where each step can be inspected and retried.
+</td>
+<td width="50%" valign="top">
+<h3>Fine-tuning</h3>
+<b>Task-specific model adaptation</b><br/>
+Dataset preparation, training runs and held-out evaluation when prompting and retrieval are not enough.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Inference</h3>
+<b>Production model serving</b><br/>
+Containerized APIs with streaming, batching and caching, optimized for latency and cost.
+</td>
+<td width="50%" valign="top">
+<h3>Evaluation</h3>
+<b>Measured model quality</b><br/>
+Tracing, test sets and regression checks for every prompt or model change before release.
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=azharthegeek&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=azharthegeek&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+## Building on GitHub since 2019
+
+<!-- counter:start -->
+<table>
+<tr>
+<td align="center" width="150"><h3>7</h3>years</td>
+<td align="center" width="150"><h3>6</h3>months</td>
+<td align="center" width="150"><h3>24</h3>days</td>
+</tr>
+</table>
+<!-- counter:end -->
+
+and counting since my first contribution on June 2, 2019
 
 </div>
 
 <div align="center">
 
-![Streak](https://streak-stats.demolab.com?user=azharthegeek&theme=tokyonight&hide_border=true)
+## Let's work together
 
-</div>
+Available for remote AI consulting and project work, based in Karachi (UTC+5).<br/>
+I usually reply within 24 hours.
 
-[![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/azharthegeek)
+[![Email me](https://img.shields.io/badge/Email_me-azharthegeek@gmail.com-2447F5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:azharthegeek@gmail.com)
 
-## Featured Projects
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**TechShoor Agri**](https://agri.techshoor.com) | Satellite imagery + DL for crop health & yield optimization | TensorFlow · FastAPI · Azure · Rasterio |
-| [**MediScan**](https://mediscan.techshoor.com) | Fracture detection in musculoskeletal X-rays (MURA dataset) | PyTorch · TensorFlow · Docker · Azure |
-| [**Roman Urdu NLP**](https://github.com/azharthegeek/sentiment-analysis-roman-urdu) | Sentiment analysis on Urdu product reviews | NLTK · Scikit-learn · Django |
-
-[![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/azharthegeek)
-
-## Research
-
-- **Study on Reinforcement Learning and Deep RL Schemes: A Review** - *SSURJET*
-- **Deep Learning Models in Agricultural Satellite Imagery: A Review** - *Global Research Congress 2023, SMIU Karachi*
-
-[![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/azharthegeek)
-
-<div align="center">
-
-📧 [azharthegeek@gmail.com](mailto:azharthegeek@gmail.com) · 🌐 [azhar.com.pk](https://azhar.com.pk) · 📅 [Book a Call](https://calendly.com/azharthegeek)
-
-![Profile Views](https://komarev.com/ghpvc/?username=azharthegeek&color=6e40c9&style=flat-square)
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=6e40c9&height=100&section=footer)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1424,100:2447F5&height=100&section=footer" alt="" width="100%" />
 
 </div>
